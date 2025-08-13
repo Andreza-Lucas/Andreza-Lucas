@@ -6,9 +6,7 @@
 
 ## 📖 Sobre mim
 
-Sou uma profissional detalhista e orientada a resultados, com formação em Contabilidade, experiência em Recursos Humanos e Fiscalização Tributária, atualmente em transição para a área de Dados.  
-
-Estou cursando graduação em ADS e faço parte da 8ª turma do programa **ONE | TECH FOUNDATION – Especialização em Data Science**, com foco em programação, bancos de dados e análise de dados.  
+Sou uma profissional detalhista e orientada a resultados, com formação em Contabilidade, experiência em Recursos Humanos e Fiscalização Tributária, atualmente em transição para a área de Dados.   
 
 Minha experiência profissional fortaleceu minhas habilidades em organização, resolução de problemas e comunicação entre equipes — competências que agora aplico a projetos de tecnologia e dados. Apaixonada por aprendizado contínuo, adapto-me rapidamente a novas ferramentas e ambientes, buscando criar soluções eficientes e orientadas por dados.  
 
