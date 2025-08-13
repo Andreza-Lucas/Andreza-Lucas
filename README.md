@@ -35,11 +35,11 @@ Minha experiência profissional fortaleceu minhas habilidades em organização, 
 
 ## 📚 Atualmente estudando:
 
-- Programação em Javascript e Python
-- Fundamentos de Ciência de Dados  
-- Python para análise e manipulação de dados  
-- SQL e modelagem de bancos de dados  
-- Visualização de dados com Power BI  
+- Programação em Javascript e Python;
+- Fundamentos de Ciência de Dados; 
+- Python para análise e manipulação de dados;
+- SQL e modelagem de bancos de dados; 
+- Visualização de dados com Power BI.
 
 ---
 
